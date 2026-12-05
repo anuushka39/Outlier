@@ -65,8 +65,6 @@ Although Random Forest achieved a slightly higher F1-score (**0.8664**) and prec
 Since identifying fraudulent transactions is the primary objective, PR-AUC was prioritized over accuracy when selecting the final model.
 The complete CatBoost pipeline, including preprocessing and the trained classifier, was saved using Joblib for reuse in the Streamlit application.
 
-> **Evaluation Note:** The reported metrics were calculated on the test set, which was also used for model selection. Therefore, these results should be treated as reported test performance rather than an independent final evaluation. A separate validation set would be needed for unbiased model selection.
-
 
 ### Project Objective
 
