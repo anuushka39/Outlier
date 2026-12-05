@@ -25,7 +25,7 @@ METRICS_PATH = BASE_DIR / "model_metrics.json"
 DATASET_CANDIDATES = [
     BASE_DIR / "data" / "AIML Dataset.csv",
     BASE_DIR / "AIML Dataset.csv",
-    BASE_DIR / "data" / "transactions.csv",
+    # BASE_DIR / "data" / "transactions.csv",
     BASE_DIR / "data" / "sample_transactions.csv",
     BASE_DIR / "sample_transactions.csv",
 ]
