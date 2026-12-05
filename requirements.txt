@@ -1,0 +1,10 @@
+# Runtime dependencies of the dashboard (tested: Python 3.12, streamlit 1.68, pandas 2.2 and 3.0, plotly 7.x)
+streamlit>=1.50
+pandas>=2.1
+numpy>=1.26
+plotly>=5.24
+joblib>=1.3
+# IMPORTANT: pin this to the scikit-learn version that SAVED fraud_detection_pipeline.pkl.
+# In your notebook run:  import sklearn; print(sklearn.__version__)   then replace the line below, e.g. scikit-learn==1.6.1
+scikit-learn>=1.3
+shap==0.51.0
