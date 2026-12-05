@@ -12,9 +12,9 @@
   <img src="https://img.shields.io/badge/Liscense-MIT-green" alt="License">
 </p>
 
----
 Try it out : https://outlier1.streamlit.app/
 
+---
 
 ## Overview
 
