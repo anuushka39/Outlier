@@ -1,4 +1,4 @@
-# 💳 OUTLIER — Financial Fraud Detection 
+# OUTLIER — Financial Fraud Detection 
 
 <p align="center">
   <b>Identifying suspicious financial transactions through machine learning and data-driven analysis.</b>
@@ -14,7 +14,7 @@
 
 ---
 
-## 📌 Overview
+## Overview
 
 Financial fraud is a growing concern as digital payment systems process millions of transactions every day. Identifying suspicious transactions among a large volume of legitimate activity is challenging, especially when fraudulent transactions represent only a very small percentage of the overall data.
 
@@ -45,7 +45,7 @@ Random Forest achieved a higher F1-score and precision, while CatBoost performed
 These differences show that model selection depends on the objective: detecting more fraud cases, reducing false alarms, or balancing both.
 So rather than relying solely on accuracy, the project focuses on metrics such as Precision, Recall, F1-score, ROC-AUC, and PR-AUC to understand how effectively each model identifies fraudulent activity while controlling false alarms.
 
-## 🏆 Final Model Selection: CatBoost
+## Final Model Selection: CatBoost
 
 CatBoost was selected as the final model using a **PR-AUC-first selection strategy**, with F1-score and precision considered as additional evaluation metrics.
 
@@ -68,7 +68,7 @@ The complete CatBoost pipeline, including preprocessing and the trained classifi
 > **Evaluation Note:** The reported metrics were calculated on the test set, which was also used for model selection. Therefore, these results should be treated as reported test performance rather than an independent final evaluation. A separate validation set would be needed for unbiased model selection.
 
 
-### 🎯 Project Objective
+### Project Objective
 
 Build and evaluate a machine learning-based fraud detection system that can:
 
@@ -81,7 +81,7 @@ Build and evaluate a machine learning-based fraud detection system that can:
 
 ---
 
-## 📑 Table of Contents
+## Table of Contents
 
 - [Why Fraud Detection?](#-why-fraud-detection)
 - [Dataset](#-dataset)
@@ -103,7 +103,7 @@ Build and evaluate a machine learning-based fraud detection system that can:
 
 ---
 
-## 🔍 Why Fraud Detection?
+## Why Fraud Detection?
 
 Not every transaction is legitimate, but not every unusual transaction is fraudulent either. A useful fraud detection system must identify suspicious activity without unnecessarily flagging genuine customers.
 
@@ -118,7 +118,7 @@ For this reason, the objective is not simply to maximize accuracy. It is to buil
 
 ---
 
-## 📂 Dataset
+## Dataset
 
 This project uses the **Fraud Detection Dataset**, which simulates mobile financial transactions based on real-world transaction patterns.
 
@@ -151,7 +151,7 @@ The target variable is `isFraud`, which indicates whether a transaction is fraud
 
 ---
 
-## ⚙️ Project Workflow
+## Project Workflow
 
 The project follows a machine learning workflow, from preparing transaction data to comparing classifiers and saving the selected model.
 
@@ -182,7 +182,7 @@ flowchart TD
 
 ---
 
-## 🧹 Data Preprocessing
+## Data Preprocessing
 
 Financial transaction data contains both numerical and categorical information. These feature types require different preprocessing techniques.
 
@@ -204,7 +204,7 @@ This ensures that the same transformations applied during training are also appl
 
 ---
 
-## 🤖 Models Implemented
+## Models Implemented
 
 Five machine learning algorithms were trained and compared.
 
@@ -220,7 +220,7 @@ Comparing different algorithms helps understand how various classification appro
 
 ---
 
-## 📊 Model Evaluation
+## Model Evaluation
 
 Since fraud is a minority class, evaluating a model using accuracy alone can give a misleading impression of its performance.
 
@@ -261,7 +261,7 @@ A few observations from the comparison:
 
 ---
 
-## 🏆 Model Selection
+## Model Selection
 
 Selecting a fraud detection model requires more than looking at its overall accuracy. The model must be capable of identifying rare fraudulent transactions while maintaining acceptable precision.
 
@@ -298,7 +298,7 @@ This provides a more practical understanding of the model's behaviour than accur
 
 ---
 
-## 📈 Evaluation Visualizations
+## Evaluation Visualizations
 
 The following visualizations provide a closer look at model performance and classification behaviour.
 
@@ -354,7 +354,7 @@ These importance values indicate how the model uses features for prediction; the
 
 ---
 
-## 💾 Model Saving and Loading
+## Model Saving and Loading
 
 After model evaluation and selection, the trained CatBoost pipeline is saved using Joblib.
 
@@ -391,7 +391,7 @@ Saving the complete pipeline ensures that new transaction data undergoes the sam
 
 ---
 
-## 🔮 Making Predictions
+## Making Predictions
 
 The loaded pipeline can be used to predict whether a new transaction is potentially fraudulent.
 
@@ -432,7 +432,7 @@ print("Fraud Score:", round(fraud_score[0], 4))
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Category | Technologies |
 |---|---|
@@ -447,7 +447,7 @@ print("Fraud Score:", round(fraud_score[0], 4))
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 The following is a suggested documentation structure. Adjust it to match the actual files in your repository.
 
@@ -480,7 +480,7 @@ Outlier/
 
 ---
 
-## 🚀 Installation and Setup
+## Installation and Setup
 
 The exact setup commands depend on the files included in the repository.
 
@@ -558,9 +558,9 @@ Users can enter transaction details and get a prediction indicating whether a tr
 3. Fraud Probability Score: Displays the model's predicted fraud score.
 4. Interactive Interface: Provides a simple interface for testing individual transactions without manually executing Python scripts.
 
+---
 
-```
-## 🚧 Future Improvements
+## Future Improvements
 
 Some possible directions for extending this project include:
 
@@ -574,7 +574,7 @@ Some possible directions for extending this project include:
 
 ---
 
-## 📝 Conclusion
+## Conclusion
 
 This project explores how machine learning can help identify fraudulent financial transactions in a highly imbalanced dataset.
 
@@ -588,7 +588,7 @@ The results are based on a synthetic dataset and should not be interpreted as a 
 
 ---
 
-## 🎤 Project Pitch
+## Project Pitch
 
 > I built a machine learning-based financial fraud detection system using approximately 6.36 million synthetic transactions from the PaySim dataset. I trained and compared five classification algorithms, focusing on metrics such as Precision, Recall, F1-score, and PR-AUC because fraud detection involves highly imbalanced data. CatBoost was selected as the final model based on its highest PR-AUC of 0.95028. I also integrated preprocessing and classification into a single Scikit-learn pipeline and saved the trained model using Joblib for reusable predictions.
 
