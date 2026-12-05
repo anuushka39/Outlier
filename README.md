@@ -328,7 +328,7 @@ Highlights the trade-off between Precision and Recall, which is particularly imp
 
 ---
 
-## 🔎 Feature Importance
+## Feature Importance
 
 Understanding which transaction attributes contribute to model predictions helps interpret the patterns learned by the classifier.
 
@@ -540,9 +540,9 @@ http://localhost:8501
 ```
 
 ### 6. Stop the Application
-
+```
 Press Ctrl + C in the terminal to stop the Streamlit server.
----
+```
 
 ### Streamlit Web Application
 
