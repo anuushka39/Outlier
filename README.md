@@ -13,6 +13,10 @@
 </p>
 
 ---
+Try it out : 
+```
+https://outlier1.streamlit.app/
+```
 
 ## Overview
 
