@@ -5,4 +5,4 @@ venv/
 .env
 .ipynb_checkpoints/
 .DS_Store
-core/data/*.csv
+core/data/AIML Dataset heavy.csv
