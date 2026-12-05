@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Machine%20Learning-Classification-orange" alt="Machine Learning">
   <img src="https://img.shields.io/badge/Scikit--learn-ML%20Pipeline-F7931E?logo=scikitlearn" alt="Scikit-learn">
   <img src="https://img.shields.io/badge/CatBoost-Final%20Model-yellow" alt="CatBoost">
-  <img src="https://img.shields.io/badge/Dataset-LicenseMIT-green" alt="License">
+  <img src="https://img.shields.io/badge/Liscense-MIT-green" alt="License">
 </p>
 
 ---
