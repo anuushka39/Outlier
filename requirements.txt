@@ -6,5 +6,5 @@ plotly>=5.24
 joblib>=1.5.3
 # IMPORTANT: pin this to the scikit-learn version that SAVED fraud_detection_pipeline.pkl.
 # In your notebook run:  import sklearn; print(sklearn.__version__)   then replace the line below, e.g. scikit-learn==1.6.1
-scikit-learn>=1.6.1
+scikit-learn==1.6.1
 shap==0.51.0
